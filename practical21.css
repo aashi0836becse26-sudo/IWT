@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Annual College Event 2026</h1>
+<div class="gallery">
+    <img src="img/music.jpg" alt="Music night poster">
+    <img src="img/dance.jpg" alt="Dance show poster">
+    <img src="img/tech.jpg" alt="Tech expo poster">
+</div>
+<h2>Event Video</h2>
+<video controls preload="none" poster="img/music.jpg">
+    <source src="media/event.webm" type="video/webm">
+</video>
+</body>
+</html>
+style.css
+body {
+    font-family: Arial;
+    text-align: center;
+}
+h1 {
+    background: navy;
+    color: white;
+    padding: 10px;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.gallery img {
+    width: 30%;
+}
+video {
+    width: 480px;
+    max-width: 100%;
+}
+@media (max-width: 800px) {
+    .gallery img { width: 45%; }
+}
+@media (max-width: 500px) {
+    .gallery img { width: 95%; }
+}
