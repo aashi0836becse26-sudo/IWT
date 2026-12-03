@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Types of CSS</title>
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+<!-- Internal CSS -->
+<style>
+h2 { color: green; text-decoration: underline; }
+.note { font-style: italic; line-height: 1.8; }
+</style>
+</head>
+<body>
+<!-- Inline CSS -->
+<h1 style="color: red; text-align: center;">My Webpage</h1>
+<h2>Hello Students!</h2>
+<p class="note">This paragraph uses a class selector.</p>
+<p id="intro">This paragraph uses an ID selector.</p>
+</body>
+</html>
+
+style.css (external CSS)
+/* Element selector */
+body {
+    font-family: Arial;
+    background-color: aliceblue;
+}
+p {
+    font-size: 18px;
+}
+
+/* ID selector */
+#intro {
+    color: purple;
+    font-size: 1.3em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
