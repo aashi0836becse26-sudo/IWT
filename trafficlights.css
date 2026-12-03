@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Traffic Light Hover</title>
+
+<style>
+body {
+    text-align: center;
+    background: lightgray;
+    font-family: Arial;
+}
+
+.traffic-light {
+    background: black;
+    width: 100px;
+    padding: 15px;
+    margin: 50px auto;
+    border-radius: 20px;
+}
+
+.light {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin: 10px auto;
+    opacity: 0.3;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.red {
+    background: red;
+}
+
+.yellow {
+    background: yellow;
+}
+
+.green {
+    background: limegreen;
+}
+
+/* Hover Effects */
+.red:hover {
+    opacity: 1;
+    box-shadow: 0 0 25px red;
+}
+
+.yellow:hover {
+    opacity: 1;
+    box-shadow: 0 0 25px yellow;
+}
+
+.green:hover {
+    opacity: 1;
+    box-shadow: 0 0 25px lime;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Traffic Lights</h1>
+
+<div class="traffic-light">
+    <div class="light red"></div>
+    <div class="light yellow"></div>
+    <div class="light green"></div>
+</div>
+
+</body>
+</html>
