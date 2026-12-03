@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Shopping Store</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+header {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: orange;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+h2 {
+    text-align: center;
+    margin: 25px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 25px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 8px gray;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px gray;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 12px;
+}
+
+.price {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px;
+}
+
+button {
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: black;
+    color: white;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 700px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MY SHOPPING STORE</h1>
+    <p>Welcome to Online Shopping</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<h2>Our Products</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Shoes">
+        <h3>Sports Shoes</h3>
+        <p class="price">₹999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Watch">
+        <h3>Smart Watch</h3>
+        <p class="price">₹1,499</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Headphones">
+        <h3>Headphones</h3>
+        <p class="price">₹799</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Bag">
+        <h3>Travel Bag</h3>
+        <p class="price">₹1,199</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=T-Shirt">
+        <h3>T-Shirt</h3>
+        <p class="price">₹499</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Laptop">
+        <h3>Laptop</h3>
+        <p class="price">₹45,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Mobile">
+        <h3>Smart Phone</h3>
+        <p class="price">₹14,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Sunglasses">
+        <h3>Sunglasses</h3>
+        <p class="price">₹699</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Perfume">
+        <h3>Perfume</h3>
+        <p class="price">₹899</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Wallet">
+        <h3>Wallet</h3>
+        <p class="price">₹399</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Keyboard">
+        <h3>Keyboard</h3>
+        <p class="price">₹1,299</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placehold.co/200x160?text=Camera">
+        <h3>Camera</h3>
+        <p class="price">₹24,999</p>
+        <button>Add to Cart</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 My Shopping Store | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
