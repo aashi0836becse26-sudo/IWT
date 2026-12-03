@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Selectors</title>
+<style>
+/* Inheritance */
+.profile { font-family: Georgia; color: darkgreen; }
+
+p { color: blue; }                      /* element selector */
+.student { font-size: 20px; }           /* class selector */
+#name { color: red; }                   /* ID selector */
+input[type="text"] { background: lightyellow; }  /* attribute */
+h2, p.student { font-weight: bold; }    /* group and combined */
+</style>
+</head>
+<body>
+<div class="profile">
+    <h2>Student Profile</h2>
+    <p id="name">Name: Rahul</p>
+    <p class="student">Course: BCA</p>
+    <span>City: Chandigarh</span>
+    <br><br>
+    <input type="text" value="Student ID">
+</div>
+</body>
+</html>
