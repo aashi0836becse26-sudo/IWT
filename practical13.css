@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.card {
+    width: 200px;
+    height: 150px;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    background: lightblue;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h3>Product</h3>
+<p>Price: ₹500</p>
+<button>Buy Now</button>
+</div>
+</body>
+</html>
